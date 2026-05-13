@@ -506,7 +506,7 @@ font-size: 40px;
 
 }
 .grid-3{
-grid-template-columns: 1fr;
+grid-template-columns: 2.1fr;
 
 
 }
@@ -603,4 +603,23 @@ padding: 20px;
 
 }
 
+
+.grid-6{
+grid-template-columns: 1fr;
+justify-content: center;
+
+
+}
+
+.Collection1 .h3  {
+
+font-size: 10px;
+
+}
+
+.Contact1 .h2{
+
+font-size: 10px;
+
+}
  }
