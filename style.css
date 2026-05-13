@@ -591,8 +591,16 @@ padding: 20px;
 
 
 }
+.footer-contenu{
+display: flex;
+flex-direction: column;
+gap: 20PX ;
+align-items: center;
+}
+.footer {
+text-align: center;
+padding: 20px;
 
-
+}
 
  }
-
